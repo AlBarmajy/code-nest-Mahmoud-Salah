@@ -1,0 +1,194 @@
+/* External CSS: اكتب الستايل هنا */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+.promo {
+  display: none;
+}
+.ghost {
+  visibility: hidden;
+}
+/* Start Header */
+header {
+  background: #0f172a;
+  height: 10vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+}
+.brand {
+  display: flex;
+  align-content: center;
+}
+.brand img {
+  padding: 1em;
+  width: 15vw;
+}
+nav ul {
+  display: flex;
+}
+ul {
+  list-style: none;
+}
+header li a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: rgb(203, 213, 225, 0.8);
+  padding: 2em;
+}
+.hero {
+  background-image:
+    linear-gradient(
+      to bottom right,
+      rgb(15, 23, 42, 0.7),
+      rgb(15, 23, 42, 0.4)
+    ),
+    url(images/hero.jpg);
+  background-size: cover;
+  height: 105vh;
+  align-content: center;
+  text-align: center;
+}
+.hero * {
+  width: 50vw;
+  margin: 0 auto;
+}
+.hero h1 {
+  font-size: 4rem;
+  color: #f8fafc;
+}
+.hero h1 span {
+  color: #6366f1;
+}
+.hero p {
+  margin-top: 2rem;
+  margin-bottom: 4rem;
+  font-size: 1.75rem;
+  color: rgb(203, 213, 225, 0.8);
+}
+.hero .btn {
+  border: solid white;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  padding: 1em 2.5em;
+  margin: 10px;
+  color: #0f172a;
+}
+.hero .btn:first-of-type {
+  background-color: #38bdf8;
+}
+.hero .btn-outline {
+  color: #f8fafc;
+  transition: background-color 0.3s linear;
+}
+.hero .btn-outline:hover {
+  background-color: #0f172a;
+}
+/* End Header */
+/* Start Features */
+.features .container {
+  padding: 7rem 14rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #f8fafc;
+}
+.features h2 {
+  width: 100vw;
+  text-align: center;
+  font-size: 2.25rem;
+}
+.features .section-sub {
+  width: 100vw;
+  text-align: center;
+  padding: 10px 0 50px;
+}
+.features .card {
+  width: 29%;
+  border-radius: 1rem;
+  background-color: #f8fafc;
+  padding: 2rem;
+  border: solid rgb(0, 0, 0, 0.05);
+}
+.features .card .num {
+  color: #38bdf8;
+  font-weight: 700;
+}
+.features .card h3 {
+  font-weight: 700;
+  margin-block: 1rem;
+  font-weight: 900;
+}
+.features .card p {
+  color: rgba(0, 0, 0, 0.8);
+}
+.features .card-1 {
+  border-top: solid #6365f1 4px;
+  margin-right: 2rem;
+}
+.features .card-2 {
+  border-top: solid #38bdf8 4px;
+  margin-right: 2rem;
+}
+.features .card-3 {
+  border-top: solid #475569 4px;
+}
+/* End Features */
+/* Start Skills */
+.skills {
+  padding-block: 5rem;
+  text-align: center;
+}
+.skills h2 {
+  font-size: 2.25rem;
+}
+.skills ul {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.skills ul li {
+  border: solid 1px;
+  border-radius: 2rem;
+  color: #6366f1;
+  font-weight: 500;
+  background-color: #38bff85d;
+  padding: 0.5rem 1.5rem;
+}
+/* End Skills */
+/* Start CTA */
+.cta {
+  background-color: #6365f1a3;
+  padding-block: 6rem;
+  text-align: center;
+}
+.cta h2 {
+  color: #f8fafc;
+}
+.cta p {
+  color: #cbd5e1;
+  padding: 1rem 0 2.5rem;
+}
+.cta .btn {
+  background-color: #f8fafc;
+  padding: 1rem 2.5rem;
+  color: #6365f1;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+/* End CTA */
+/* Start Footer */
+footer {
+  background-color: #0f172a;
+  color: #475569;
+  height: 10vh;
+  text-align: center;
+  align-content: center;
+}
+/* End Footer */
